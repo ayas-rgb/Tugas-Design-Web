@@ -1,44 +1,71 @@
 <!DOCTYPE html>
-<html>
+<html lang="id">
 <head>
-	<title>Hasil Portofolio</title>
-	<meta charset="UTF-8">
-	<meta name="viewport" content="width=device-width, initial-scale=1.0">
-	<style>
-		body {
-			font-family: Arial;
-			text-align: center;
-		}
-		h2 {
-			margin-top: 30px;
-		}
-		img, video {
-			margin-top: 10px;
-		}
-	</style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hasil Portofolio</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 40px;
+            text-align: left;
+            line-height: 1.6;
+        }
+
+        h1 {
+            margin-bottom: 20px;
+        }
+
+        .identitas {
+            margin-bottom: 30px;
+        }
+
+        .identitas p {
+            margin: 5px 0;
+            font-size: 16px;
+        }
+
+        h2 {
+            margin-top: 25px;
+            margin-bottom: 10px;
+        }
+
+        img, video, audio {
+            display: block;
+            margin-top: 10px;
+        }
+    </style>
 </head>
+
 <body>
 
-<h1>Media Mahasiswa</h1>
+    <h1>Media Mahasiswa</h1>
 
-<!-- GAMBAR -->
-<h2>Gambar</h2>
-<img src="gambar/gambar.jpeg" width="250" alt="Foto Hasil Dokumentasi">
+    <!-- IDENTITAS -->
+    <div class="identitas">
+        <p><strong>Nama</strong> : Meylinda Laraswati</p>
+        <p><strong>NIM</strong> : 1125102201</p>
+        <p><strong>Mata Kuliah</strong> : Desain Web</p>
+    </div>
 
-<!-- VIDEO -->
-<h2>Video</h2>
-<video width="320" controls>
-	<source src="video/video.mp4" type="video/mp4">
-	Browser tidak mendukung video.
-</video>
+    <!-- GAMBAR -->
+    <h2>Gambar</h2>
+    <img src="gambar/gambar.jpeg" width="250" alt="Foto Hasil Dokumentasi">
 
-<!-- AUDIO -->
-<h2>Audio</h2>
-<audio controls>
-	<source src="audio/audio.mp4" type="audio/mpeg">
-	Browser tidak mendukung audio.
-</audio>
+    <!-- VIDEO -->
+    <h2>Video</h2>
+    <video width="320" controls>
+        <source src="video/video.mp4" type="video/mp4">
+        Browser tidak mendukung video.
+    </video>
 
+    <!-- AUDIO -->
+    <h2>Audio</h2>
+    <audio controls>
+        <source src="audio/audio.mp4" type="audio/mp4">
+        Browser tidak mendukung audio.
+    </audio>
 
 </body>
 </html>

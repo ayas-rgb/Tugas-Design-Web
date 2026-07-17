@@ -1,0 +1,657 @@
+/* ===========================
+   GOOGLE FONT
+=========================== */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+/* ===========================
+   RESET
+=========================== */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:#f8f9fa;
+    color:#212529;
+    overflow-x:hidden;
+}
+
+/* ===========================
+   WARNA DASAR
+=========================== */
+:root{
+    --primary:#7C3AED;
+    --secondary:#FACC15;
+    --dark:#111827;
+    --light:#ffffff;
+    --gray:#6c757d;
+}
+
+/* ===========================
+   NAVBAR
+=========================== */
+.navbar{
+    background:rgba(17,24,39,.95)!important;
+    transition:.4s;
+    padding:15px 0;
+}
+
+.navbar-brand{
+    font-size:28px;
+    font-weight:700;
+    color:#fff!important;
+}
+
+.nav-link{
+    color:#fff!important;
+    font-weight:500;
+    margin-left:15px;
+    transition:.3s;
+}
+
+.nav-link:hover{
+    color:var(--secondary)!important;
+}
+
+.nav-link.active{
+    color:var(--secondary)!important;
+    font-weight:700;
+}
+
+.navbar .btn{
+    font-weight:600;
+}
+
+/* ===========================
+   HERO
+=========================== */
+.hero{
+    min-height:100vh;
+    display:flex;
+    align-items:center;
+    background:
+    linear-gradient(
+        rgba(17,24,39,.75),
+        rgba(17,24,39,.75)
+    ),
+    url("../gambar/hero.png");
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+    padding-top:90px;
+}
+
+.hero h1{
+    font-size:55px;
+    font-weight:700;
+    line-height:1.3;
+}
+
+.hero p{
+    font-size:18px;
+}
+
+.hero img{
+    max-width:100%;
+}
+
+/* ===========================
+   BUTTON
+=========================== */
+.btn{
+    transition:.3s;
+}
+
+.btn-warning{
+    background:var(--secondary);
+    border:none;
+    color:#111;
+    font-weight:600;
+}
+
+.btn-warning:hover{
+    transform:translateY(-3px);
+    box-shadow:0 10px 20px rgba(0,0,0,.2);
+}
+
+.btn-dark:hover{
+    transform:translateY(-3px);
+}
+
+.btn-outline-light:hover{
+    color:#111;
+}
+
+/* ===========================
+   SECTION
+=========================== */
+section{
+    padding:80px 0;
+}
+
+section h2{
+    font-weight:700;
+    margin-bottom:15px;
+}
+
+section p{
+    color:#666;
+}
+
+/* ===========================
+   ANIMASI
+=========================== */
+@keyframes float{
+    0%{
+        transform:translateY(0);
+    }
+
+    50%{
+        transform:translateY(-12px);
+    }
+
+    100%{
+        transform:translateY(0);
+    }
+}
+
+/* ===========================
+   KEUNGGULAN
+=========================== */
+.card{
+    border:none;
+    border-radius:20px;
+    overflow:hidden;
+    transition:.4s ease;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 15px 35px rgba(0,0,0,.15);
+}
+
+.card i{
+    transition:.3s;
+}
+
+.card:hover i{
+    transform:scale(1.2);
+}
+
+.card h5{
+    font-weight:600;
+    margin-top:10px;
+}
+
+.card p{
+    font-size:15px;
+    color:#666;
+    line-height:1.7;
+}
+
+/* ===========================
+   EVENT POPULER
+=========================== */
+.card-img-top{
+    height:250px;
+    object-fit:cover;
+}
+
+.card-body h4{
+    font-size:24px;
+    font-weight:700;
+    margin-top:10px;
+}
+
+.card-body h5{
+    color:var(--primary);
+    font-weight:700;
+}
+
+.badge{
+    font-size:14px;
+    padding:8px 15px;
+    border-radius:30px;
+}
+
+/* Tombol pada card */
+.card-footer{
+    background:#fff;
+    padding:20px;
+}
+
+.card-footer .btn{
+    border-radius:50px;
+    font-weight:600;
+    transition:.3s;
+}
+
+.card-footer .btn:hover{
+    letter-spacing:1px;
+}
+
+/* ===========================
+   PROMO
+=========================== */
+.promo-img{
+    width: 100%;
+    height: 420px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+.bg-dark{
+    background:var(--dark)!important;
+}
+
+.bg-dark h2{
+    color:#fff;
+}
+
+.bg-dark p{
+    color:#ddd;
+}
+
+.bg-dark img{
+    width:100%;
+    height:420px;
+    object-fit:cover;
+    border: radius 15px;
+    animation:float 5s ease-in-out infinite;
+}
+
+/* ==========================
+   PROMO
+========================== */
+.promo-section{
+    background:
+    linear-gradient(rgba(0,0,0,.65),
+    rgba(0,0,0,.65)),
+    url("../gambar/promo.png");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding:120px 0;
+    color:#fff;
+}
+
+.promo-section h2{
+
+    font-size:48px;
+
+    font-weight:700;
+
+}
+
+.promo-section p{
+    font-size:20px;
+    max-width:650px;
+    line-height:1.8;
+}
+/* ===========================
+   CARA PEMBELIAN
+=========================== */
+.bi-search,
+.bi-ticket-perforated,
+.bi-credit-card,
+.bi-phone{
+    transition:.3s;
+}
+
+.col-md-3:hover i{
+    color:var(--primary)!important;
+    transform:scale(1.2);
+}
+
+.col-md-3 h5{
+    font-weight:600;
+}
+
+.col-md-3 p{
+    font-size:15px;
+}
+
+/* ===========================
+   TESTIMONI
+=========================== */
+.text-warning{
+    color:var(--secondary)!important;
+}
+
+.testimonial .card,
+.card.shadow-sm{
+    border-radius:18px;
+    transition:.3s;
+}
+
+.card.shadow-sm:hover{
+    transform:translateY(-8px);
+}
+
+.card.shadow-sm h5{
+    font-weight:600;
+}
+
+/* ===========================
+   CTA
+=========================== */
+.bg-warning{
+    background:var(--secondary)!important;
+}
+
+.bg-warning h2{
+    color:#111;
+}
+
+.bg-warning p{
+    color:#222;
+}
+
+.bg-warning .btn{
+    transition:.3s;
+}
+
+.bg-warning .btn:hover{
+    transform:scale(1.05);
+}
+
+/* ===========================
+   SPACING
+=========================== */
+.py-5{
+    padding-top:90px!important;
+    padding-bottom:90px!important;
+}
+
+.mb-5{
+    margin-bottom:3rem!important;
+}
+
+.g-4{
+    row-gap:1.5rem;
+}
+
+/* ===========================
+   FOOTER
+=========================== */
+footer{
+    background:var(--dark);
+}
+
+footer h3,
+footer h5{
+    color:#fff;
+    font-weight:700;
+}
+
+footer p{
+    color:#d1d5db;
+    line-height:1.8;
+}
+
+footer ul{
+    padding-left:0;
+}
+
+footer ul li{
+    list-style:none;
+    margin-bottom:12px;
+}
+
+footer ul li a{
+    color:#d1d5db;
+    text-decoration:none;
+    transition:.3s;
+}
+
+footer ul li a:hover{
+    color:var(--secondary);
+    padding-left:6px;
+}
+
+footer hr{
+    border-color:rgba(255,255,255,.15);
+}
+
+footer i{
+    margin-right:8px;
+}
+
+/* ===========================
+   GAMBAR
+=========================== */
+img{
+    max-width:100%;
+    display:block;
+}
+
+.hero img,
+.bg-dark img{
+    transition:.4s;
+}
+
+.hero img:hover,
+.bg-dark img:hover{
+    transform:scale(1.03);
+}
+
+/* ===========================
+   SCROLLBAR
+=========================== */
+::-webkit-scrollbar{
+    width:10px;
+}
+
+::-webkit-scrollbar-track{
+    background:#f1f1f1;
+}
+
+::-webkit-scrollbar-thumb{
+    background:var(--primary);
+    border-radius:20px;
+}
+
+::-webkit-scrollbar-thumb:hover{
+    background:#5b21b6;
+}
+
+/* ===========================
+   ANIMASI
+=========================== */
+.fade-up{
+    animation:fadeUp .8s ease;
+}
+
+@keyframes fadeUp{
+    from{
+        opacity:0;
+        transform:translateY(40px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+
+}
+
+/* ===========================
+   RESPONSIVE TABLET
+=========================== */
+@media (max-width:992px){
+    .hero{
+        text-align:center;
+        padding-top:120px;
+    }
+
+    .hero h1{
+        font-size:42px;
+    }
+
+    .hero p{
+        font-size:17px;
+    }
+
+    .hero img{
+        margin-top:40px;
+        max-width:80%;
+        margin-left:auto;
+        margin-right:auto;
+    }
+
+    .navbar-nav{
+        text-align:center;
+        margin-top:20px;
+    }
+
+    .navbar .btn{
+        margin-top:15px;
+    }
+
+}
+
+/* ===========================
+   RESPONSIVE MOBILE
+=========================== */
+@media (max-width:768px){
+    section{
+        padding:60px 0;
+    }
+
+    .hero h1{
+        font-size:34px;
+    }
+
+    .hero p{
+        font-size:16px;
+    }
+
+    .display-4{
+        font-size:2rem;
+    }
+
+    .card-img-top{
+        height:220px;
+    }
+
+    .btn-lg{
+        width:100%;
+        margin-bottom:15px;
+    }
+
+    footer{
+        text-align:center;
+    }
+
+}
+
+/* ===========================
+   RESPONSIVE HP KECIL
+=========================== */
+@media (max-width:576px){
+    .hero{
+        min-height:auto;
+        padding:130px 0 70px;
+    }
+
+    .hero h1{
+        font-size:28px;
+    }
+
+    .hero p{
+        font-size:15px;
+    }
+
+    .badge{
+        font-size:12px;
+    }
+
+    .card-body h4{
+        font-size:20px;
+    }
+
+    .card-body h5{
+        font-size:18px;
+    }
+
+    footer h3{
+        font-size:26px;
+    }
+
+}
+
+/* ===========================
+   UTILITAS
+=========================== */
+.shadow-hover:hover{
+    box-shadow:0 15px 35px rgba(0,0,0,.15);
+}
+
+.rounded-20{
+    border-radius:20px;
+}
+
+.text-primary-custom{
+    color:var(--primary);
+}
+
+.text-secondary-custom{
+    color:var(--secondary);
+}
+
+/* ===========================
+   LOGIN PAGE
+=========================== */
+.login-page{
+    min-height:100vh;
+    display:flex;
+    align-items:center;
+    background:
+    linear-gradient(
+        rgba(17,24,39,.85),
+        rgba(17,24,39,.85)
+    ),
+    url("../img/login-bg.jpg");
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+}
+
+.login-page .card{
+    border-radius:20px;
+    animation:fadeUp .8s ease;
+}
+
+.login-page .form-control{
+    border-radius:12px;
+    padding:12px 15px;
+}
+
+.login-page .form-control:focus{
+    border-color:var(--primary);
+    box-shadow:0 0 10px rgba(124,58,237,.25);
+}
+
+.login-page .btn{
+    font-weight:600;
+}
+
+.login-page a{
+    color:var(--primary);
+}
+
+.login-page a:hover{
+    color:#5b21b6;
+}
+
+.form-check-label{
+    cursor:pointer;
+}

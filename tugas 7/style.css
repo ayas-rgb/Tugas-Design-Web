@@ -1,0 +1,304 @@
+/* =========================
+   RESET
+========================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+/* =========================
+   BODY
+========================= */
+
+body{
+    background:#eef2f7;
+    color:#333;
+    line-height:1.7;
+}
+
+/* =========================
+   CONTAINER
+========================= */
+
+.container{
+    width:90%;
+    max-width:900px;
+    margin:40px auto;
+    background:#fff;
+    border-radius:12px;
+    padding:35px;
+    box-shadow:0 8px 20px rgba(0,0,0,.15);
+
+    transition:.4s;
+}
+
+.container:hover{
+    box-shadow:0 15px 35px rgba(0,0,0,.25);
+}
+
+/* =========================
+   HEADER
+========================= */
+
+header{
+    text-align:center;
+    margin-bottom:35px;
+}
+
+header h1{
+    color:#0d6efd;
+    font-size:38px;
+    font-weight:700;
+
+    transition:.4s;
+    animation:warnaJudul 3s infinite;
+}
+
+header h1:hover{
+    transform:scale(1.08);
+    color:#084298;
+}
+
+/* =========================
+   IDENTITAS
+========================= */
+
+.identitas{
+    background:#f8fbff;
+    border-left:6px solid #0d6efd;
+    padding:20px;
+    border-radius:10px;
+    margin-bottom:30px;
+
+    transition:.4s;
+}
+
+.identitas:hover{
+    transform:translateX(10px);
+}
+
+.identitas h2{
+    color:#0d6efd;
+    margin-bottom:15px;
+    font-size:24px;
+}
+
+.identitas p{
+    margin:8px 0;
+    font-size:16px;
+}
+
+/* =========================
+   MEDIA
+========================= */
+
+.media{
+    margin-bottom:30px;
+    padding:20px;
+    border:1px solid #ddd;
+    border-radius:10px;
+    background:#fafafa;
+
+    transition:.4s;
+}
+
+.media:hover{
+    transform:translateY(-8px);
+    box-shadow:0 10px 20px rgba(0,0,0,.15);
+}
+
+.media h2{
+    color:#0d6efd;
+    margin-bottom:15px;
+    display:inline-block;
+    position:relative;
+}
+
+.media h2::after{
+    content:"";
+    display:block;
+    width:100%;
+    height:3px;
+    background:#0d6efd;
+    margin-top:5px;
+
+    animation:garisBerjalan 2s;
+}
+
+/* =========================
+   GAMBAR
+========================= */
+
+img{
+    width:260px;
+    border-radius:10px;
+    border:3px solid #ddd;
+    display:block;
+
+    transition:.4s;
+    animation:zoomImage 4s infinite;
+}
+
+img:hover{
+    transform:scale(1.08);
+}
+
+/* =========================
+   VIDEO
+========================= */
+
+video{
+    width:100%;
+    max-width:500px;
+    border-radius:10px;
+    display:block;
+
+    transition:.4s;
+}
+
+video:hover{
+    transform:scale(1.03);
+}
+
+/* =========================
+   AUDIO
+========================= */
+
+audio{
+    width:100%;
+    max-width:500px;
+
+    transition:.4s;
+}
+
+audio:hover{
+    transform:scale(1.02);
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+footer{
+    margin-top:35px;
+    text-align:center;
+    color:#666;
+    border-top:1px solid #ddd;
+    padding-top:20px;
+    font-size:15px;
+}
+
+/* =========================
+   ANIMATION
+========================= */
+
+.fade-down{
+    animation:fadeDown 1s ease;
+}
+
+.fade-up{
+    animation:fadeUp 1s ease;
+}
+
+@keyframes fadeDown{
+
+    from{
+        opacity:0;
+        transform:translateY(-40px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+
+}
+
+@keyframes fadeUp{
+
+    from{
+        opacity:0;
+        transform:translateY(50px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+
+}
+
+@keyframes zoomImage{
+
+    0%{
+        transform:scale(1);
+    }
+
+    50%{
+        transform:scale(1.03);
+    }
+
+    100%{
+        transform:scale(1);
+    }
+
+}
+
+@keyframes warnaJudul{
+
+    0%{
+        color:#0d6efd;
+    }
+
+    50%{
+        color:#5a9bff;
+    }
+
+    100%{
+        color:#0d6efd;
+    }
+
+}
+
+@keyframes garisBerjalan{
+
+    from{
+        width:0;
+    }
+
+    to{
+        width:100%;
+    }
+
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width:768px){
+
+.container{
+    width:95%;
+    padding:20px;
+}
+
+header h1{
+    font-size:30px;
+}
+
+.identitas h2,
+.media h2{
+    font-size:20px;
+}
+
+img,
+video,
+audio{
+    width:100%;
+}
+
+}

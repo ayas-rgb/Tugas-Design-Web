@@ -1,0 +1,367 @@
+/* ===================================
+   GOOGLE RESET
+=================================== */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+/* ===================================
+   BODY
+=================================== */
+body{
+    background:#edf2f7;
+    color:#333;
+    line-height:1.8;
+}
+
+/* ===================================
+   CONTAINER
+=================================== */
+.container{
+    width:90%;
+    max-width:1100px;
+    margin:40px auto;
+    background:#ffffff;
+    border-radius:18px;
+    overflow:hidden;
+    box-shadow:0 15px 40px rgba(0,0,0,.12);
+}
+
+/* ===================================
+   HEADER
+=================================== */
+.header{
+    background:linear-gradient(135deg,#0d6efd,#4d94ff);
+    color:white;
+    text-align:center;
+    padding:55px 20px;
+}
+
+.header h1{
+    font-size:42px;
+    font-weight:700;
+    margin-bottom:10px;
+}
+
+.header p{
+    font-size:18px;
+    font-weight:300;
+}
+
+/* ===================================
+   IDENTITAS
+=================================== */
+.identitas{
+    padding:40px;
+}
+
+.identitas h2{
+    color:#0d6efd;
+    margin-bottom:25px;
+    font-size:30px;
+    text-align:center;
+}
+
+.data-identitas{
+    background:#f8fbff;
+    border-left:6px solid #0d6efd;
+    border-radius:12px;
+    padding:25px;
+}
+
+.data-identitas p{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin:15px 0;
+    font-size:17px;
+}
+
+.data-identitas strong{
+    color:#0d6efd;
+}
+
+/* ===================================
+   FOTO PROFIL
+=================================== */
+.foto{
+    text-align:center;
+    padding:20px 40px 40px;
+}
+
+.foto img{
+    width:180px;
+    height:180px;
+    object-fit:cover;
+    border-radius:50%;
+    border:6px solid #0d6efd;
+    box-shadow:0 10px 25px rgba(0,0,0,.15);
+    transition:.4s;
+}
+
+.foto img:hover{
+    transform:scale(1.08) rotate(3deg);
+}
+
+/* ===================================
+   TENTANG SAYA
+=================================== */
+.tentang{
+    padding:40px;
+}
+
+.tentang h2{
+    text-align:center;
+    color:#0d6efd;
+    font-size:30px;
+    margin-bottom:20px;
+}
+
+.tentang p{
+    text-align:justify;
+    font-size:17px;
+    color:#555;
+    background:#f8fbff;
+    padding:25px;
+    border-radius:15px;
+    border-left:5px solid #0d6efd;
+}
+
+/* ===================================
+   SKILL
+=================================== */
+.skill{
+    padding:40px;
+}
+
+.skill h2{
+    text-align:center;
+    color:#0d6efd;
+    font-size:30px;
+    margin-bottom:30px;
+}
+
+.skill-list{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:20px;
+}
+
+.skill-card{
+    background:#ffffff;
+    padding:25px;
+    text-align:center;
+    border-radius:15px;
+    box-shadow:0 8px 20px rgba(0,0,0,.08);
+    transition:.3s;
+}
+
+.skill-card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 15px 30px rgba(0,0,0,.15);
+}
+
+.skill-card i{
+    font-size:35px;
+    color:#0d6efd;
+    margin-bottom:15px;
+}
+
+/* ===================================
+   PENDIDIKAN
+=================================== */
+.pendidikan{
+    padding:40px;
+}
+
+.pendidikan h2{
+    text-align:center;
+    color:#0d6efd;
+    margin-bottom:30px;
+}
+
+.timeline{
+    border-left:4px solid #0d6efd;
+    padding-left:25px;
+}
+
+.timeline-item{
+    background:#f8fbff;
+    padding:20px;
+    margin-bottom:20px;
+    border-radius:12px;
+    position:relative;
+}
+
+.timeline-item::before{
+    content:"";
+    width:15px;
+    height:15px;
+    background:#0d6efd;
+    border-radius:50%;
+    position:absolute;
+    left:-34px;
+    top:25px;
+}
+
+.timeline-item h3{
+    color:#0d6efd;
+}
+
+/* ===================================
+   PROJECT
+=================================== */
+.project{
+    padding:40px;
+}
+
+.project h2{
+    text-align:center;
+    color:#0d6efd;
+    margin-bottom:30px;
+}
+
+.project-list{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:25px;
+}
+
+.project-card{
+    background:#fff;
+    border-radius:15px;
+    padding:25px;
+    box-shadow:0 10px 25px rgba(0,0,0,.1);
+    transition:.3s;
+}
+
+.project-card:hover{
+    transform:scale(1.03);
+}
+
+.project-card h3{
+    color:#0d6efd;
+    margin-bottom:10px;
+}
+
+/* ===================================
+   KONTAK
+=================================== */
+.kontak{
+    padding:40px;
+    background:#f8fbff;
+}
+
+.kontak h2{
+    text-align:center;
+    color:#0d6efd;
+    margin-bottom:25px;
+}
+
+.kontak ul{
+    list-style:none;
+}
+
+.kontak li{
+    padding:12px;
+    font-size:17px;
+}
+
+.kontak i{
+    color:#0d6efd;
+    margin-right:10px;
+}
+
+/* ===================================
+   FOOTER
+=================================== */
+.footer{
+    background:#0d6efd;
+    color:white;
+    text-align:center;
+    padding:25px;
+    font-size:16px;
+}
+
+/* ===================================
+   BUTTON
+=================================== */
+.btn{
+    display:inline-block;
+    margin-top:20px;
+    padding:12px 30px;
+    background:#0d6efd;
+    color:white;
+    text-decoration:none;
+    border-radius:30px;
+    transition:.3s;
+}
+
+.btn:hover{
+    background:#084298;
+    transform:translateY(-5px);
+}
+
+/* ===================================
+   RESPONSIVE TABLET
+=================================== */
+@media(max-width:900px){
+
+    .skill-list{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+    .project-list{
+        grid-template-columns:1fr;
+    }
+
+    .header h1{
+        font-size:34px;
+    }
+}
+
+/* ===================================
+   RESPONSIVE HP
+=================================== */
+@media(max-width:600px){
+
+    .container{
+        width:95%;
+        margin:20px auto;
+    }
+
+    .header{
+        padding:40px 15px;
+    }
+
+    .header h1{
+        font-size:28px;
+    }
+
+    .identitas,
+    .tentang,
+    .skill,
+    .pendidikan,
+    .project,
+    .kontak{
+        padding:25px;
+    }
+
+    .data-identitas p{
+        flex-direction:column;
+        align-items:flex-start;
+        gap:5px;
+    }
+
+    .skill-list{
+        grid-template-columns:1fr;
+    }
+
+    .foto img{
+        width:140px;
+        height:140px;
+    }
+}
